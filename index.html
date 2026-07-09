@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Good Heritage Academy Rwanda | Nursery & Primary School in Nyamirambo, Kigali</title>
+<meta name="description" content="Good Heritage Academy Rwanda is a nursery and primary school in Nyamirambo, Miduha Center, Kigali — nurturing our heritage, building our hope for tomorrow since 2018.">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="assets/supabase-config.js"></script>
+<script src="assets/supabase-client.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav-wrap">
+    <a href="index.html" class="brand">
+      <img src="assets/logo.png" alt="Good Heritage Academy Rwanda logo">
+      <span>Good Heritage Academy<small>Rwanda &middot; Est. 2018</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admissions.html">Admissions</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <a href="admissions.html" class="btn nav-cta desktop-only">Apply Now</a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+  </nav>
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="academics.html">Academics</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+    <a href="admissions.html" class="btn btn-primary nav-cta">Apply Now</a>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Nyamirambo, Miduha Center &middot; Kigali</span>
+        <h1>Roots deep in <em>heritage</em>,<br>branches reaching for tomorrow.</h1>
+        <p class="hero-sub">Good Heritage Academy Rwanda is a nurturing nursery and primary school where every child grows with strong values, curious minds, and a lasting love for learning.</p>
+        <div class="hero-actions">
+          <a href="admissions.html" class="btn btn-primary">Start Admission</a>
+          <a href="about.html" class="btn btn-outline">Discover Our Story</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2018</strong><span>Established</span></div>
+          <div><strong>2</strong><span>Levels Taught</span></div>
+          <div><strong>100%</strong><span>Nurturing Care</span></div>
+        </div>
+      </div>
+      <div class="tree-wrap">
+        <svg class="tree-svg" width="360" height="380" viewBox="0 0 360 380" aria-hidden="true">
+          <path d="M180 370 L180 220" style="animation-delay:0s"/>
+          <path d="M180 300 C 150 260, 120 250, 90 210" style="animation-delay:0.2s"/>
+          <path d="M180 260 C 210 220, 240 210, 270 175" style="animation-delay:0.35s"/>
+          <path d="M180 220 C 165 190, 150 175, 130 140" style="animation-delay:0.5s"/>
+          <path d="M180 220 C 195 190, 210 175, 230 140" style="animation-delay:0.6s"/>
+          <path d="M130 140 C 120 120, 110 110, 95 90" style="animation-delay:0.9s"/>
+          <path d="M230 140 C 240 120, 252 110, 268 90" style="animation-delay:1s"/>
+          <path d="M180 220 C 178 195, 180 165, 180 130" style="animation-delay:0.75s"/>
+          <path d="M180 130 C 170 105, 165 95, 150 75" style="animation-delay:1.2s"/>
+          <path d="M180 130 C 190 105, 198 95, 215 75" style="animation-delay:1.3s"/>
+          <circle cx="95" cy="90" r="7" fill="#2E6B33" style="animation-delay:1.6s"/>
+          <circle cx="268" cy="90" r="7" fill="#4FB6E8" style="animation-delay:1.7s"/>
+          <circle cx="150" cy="75" r="6" fill="#F5B700" style="animation-delay:1.8s"/>
+          <circle cx="215" cy="75" r="6" fill="#2E6B33" style="animation-delay:1.9s"/>
+          <circle cx="130" cy="140" r="6" fill="#4FB6E8" style="animation-delay:1.4s"/>
+          <circle cx="230" cy="140" r="6" fill="#F5B700" style="animation-delay:1.5s"/>
+          <circle cx="90" cy="210" r="7" fill="#2E6B33" style="animation-delay:1.1s"/>
+          <circle cx="270" cy="175" r="7" fill="#F5B700" style="animation-delay:1.2s"/>
+          <path d="M180 370 C 160 375, 140 372, 120 380" style="animation-delay:2.1s" opacity="0.6"/>
+          <path d="M180 370 C 200 375, 220 372, 240 380" style="animation-delay:2.1s" opacity="0.6"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANNOUNCEMENTS -->
+  <section>
+    <div class="container">
+      <div class="section-head left" style="max-width:100%;">
+        <span class="eyebrow">School Announcements</span>
+        <h2>What's happening at Good Heritage Academy</h2>
+      </div>
+      <div id="announceList" class="announce-list">
+        <div class="spinner"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Why families choose us</span>
+        <h2>A school built on roots, not just results</h2>
+        <p>We believe a child's earliest years shape everything that follows — so we focus on character, curiosity, and care as much as the curriculum.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon icon-leaf">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 3C7 7 4 12 4 15a8 8 0 0016 0c0-3-3-8-8-12z" stroke="currentColor" stroke-width="1.8"/></svg>
+          </div>
+          <h3>Nurturing Environment</h3>
+          <p>Small classes, warm teachers, and a safe compound where every child is known by name.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-sky">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Strong Foundations</h3>
+          <p>A structured nursery-to-primary curriculum that builds literacy, numeracy, and confidence step by step.</p>
+        </div>
+        <div class="card">
+          <div class="icon icon-sun">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Rwandan Values, Global Outlook</h3>
+          <p>Rooted in our national heritage and language, while preparing children to thrive anywhere in the world.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEVELS PREVIEW -->
+  <section>
+    <div class="container">
+      <div class="grid-2">
+        <div class="card">
+          <span class="eyebrow">Ages 3–5</span>
+          <h3 style="font-size:1.4rem;">Nursery / Pre‑Primary</h3>
+          <p>Play-based learning that builds language, motor skills, and social confidence — the first steps of a lifelong love of school.</p>
+          <a href="academics.html" class="btn btn-outline" style="margin-top:8px;">Explore Nursery</a>
+        </div>
+        <div class="card">
+          <span class="eyebrow">Ages 6–12</span>
+          <h3 style="font-size:1.4rem;">Primary School</h3>
+          <p>A full primary curriculum in literacy, mathematics, science, and Kinyarwanda, English and French language, taught with care and discipline.</p>
+          <a href="academics.html" class="btn btn-outline" style="margin-top:8px;">Explore Primary</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUE STRIP -->
+  <section class="section-alt">
+    <div class="container">
+      <div class="value-strip">
+        <div><strong>2018</strong><span>Year Founded</span></div>
+        <div><strong>Nyamirambo</strong><span>Miduha Center, Kigali</span></div>
+        <div><strong>2</strong><span>Nursery + Primary</span></div>
+        <div><strong>6</strong><span>Days a Week Open Doors</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section>
+    <div class="container">
+      <div class="grid-2" style="align-items:center;">
+        <div class="quote-block">
+          “Good Heritage Academy gave my daughter more than lessons — she learned confidence, kindness, and how to be proud of who she is.”
+          <footer>— A Good Heritage Academy Parent</footer>
+        </div>
+        <div>
+          <span class="eyebrow">Our promise</span>
+          <h2>Our heritage, our hope for tomorrow</h2>
+          <p style="color:var(--ink-70);">Every child who walks through our gate in Nyamirambo carries a story and a heritage. Our job is to help that story grow — strong roots, wide branches, and a future full of possibility.</p>
+          <a href="about.html" class="btn btn-primary">Read Our Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="container">
+      <div class="cta-band">
+        <h2>Ready to give your child strong roots?</h2>
+        <p>Enrollment is open for Nursery and Primary. Visit us in Nyamirambo, Miduha Center, or reach out today to begin the admissions process.</p>
+        <a href="admissions.html" class="btn btn-sun">Begin Admissions</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="Good Heritage Academy Rwanda logo">
+          Good Heritage Academy Rwanda
+        </div>
+        <p style="font-size:0.9rem; max-width:32ch;">Our Heritage, Our Hope for Tomorrow. A nursery and primary school in Nyamirambo, Miduha Center, Kigali, Rwanda.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="academics.html">Academics</a></li>
+          <li><a href="admissions.html">Admissions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:0788891917">0788 891 917</a></li>
+          <li><a href="mailto:gheritageacademyrwanda7@gmail.com">gheritageacademyrwanda7@gmail.com</a></li>
+          <li>Nyamirambo, Miduha Center<br>Kigali, Rwanda</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit Us</h4>
+        <ul>
+          <li>Monday – Friday: 7:00 – 16:00</li>
+          <li>Saturday: 8:00 – 12:00</li>
+          <li><a href="contact.html">Get Directions →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Good Heritage Academy Rwanda. All rights reserved.</span>
+      <span>Nyamirambo, Miduha Center, Kigali, Rwanda &middot; <a href="admin.html" class="footer-admin-link">Staff Login</a></span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+<script>
+(async function loadAnnouncements() {
+  var listEl = document.getElementById('announceList');
+  var client = getSupabaseClient();
+  if (!client) {
+    listEl.innerHTML = '<div class="announce-empty">Announcements are not yet connected. (Site admin: configure assets/supabase-config.js)</div>';
+    return;
+  }
+  try {
+    var result = await client
+      .from('announcements')
+      .select('*')
+      .eq('published', true)
+      .order('created_at', { ascending: false })
+      .limit(5);
+
+    if (result.error) throw result.error;
+    var items = result.data || [];
+
+    if (items.length === 0) {
+      listEl.innerHTML = '<div class="announce-empty">No announcements right now — check back soon!</div>';
+      return;
+    }
+
+    listEl.innerHTML = items.map(function (a) {
+      return '<div class="announce-item">' +
+        '<span class="a-date">' + formatDate(a.created_at) + '</span>' +
+        '<h3>' + escapeHtml(a.title) + '</h3>' +
+        '<p>' + escapeHtml(a.body) + '</p>' +
+        '</div>';
+    }).join('');
+  } catch (err) {
+    console.error(err);
+    listEl.innerHTML = '<div class="announce-empty">Couldn\'t load announcements right now. Please try again later.</div>';
+  }
+})();
+</script>
+</body>
+</html>

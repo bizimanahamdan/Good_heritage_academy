@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Staff Admin | Good Heritage Academy Rwanda</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/logo.png">
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<script src="assets/supabase-config.js"></script>
+<script src="assets/supabase-client.js"></script>
+</head>
+<body class="admin-body">
+
+<!-- LOGIN SCREEN -->
+<div id="loginScreen" class="admin-login-wrap">
+  <div class="admin-login-card">
+    <img src="assets/logo.png" alt="Good Heritage Academy Rwanda logo">
+    <h1>Staff Login</h1>
+    <p>Sign in to manage announcements and view admission &amp; contact submissions.</p>
+    <div id="loginMsg" class="admin-msg"></div>
+    <form id="loginForm">
+      <div class="field">
+        <label for="loginEmail">Email</label>
+        <input type="email" id="loginEmail" required autocomplete="username">
+      </div>
+      <div class="field">
+        <label for="loginPassword">Password</label>
+        <input type="password" id="loginPassword" required autocomplete="current-password">
+      </div>
+      <button type="submit" id="loginBtn" class="btn btn-primary" style="width:100%; justify-content:center;">Sign In</button>
+    </form>
+    <p class="form-note" style="margin-top:18px;"><a href="index.html" style="color:var(--leaf); font-weight:600;">← Back to website</a></p>
+  </div>
+</div>
+
+<!-- ADMIN DASHBOARD -->
+<div id="adminShell" class="admin-shell">
+  <div class="admin-topbar">
+    <div class="container">
+      <div class="admin-brand">
+        <img src="assets/logo.png" alt="logo">
+        Good Heritage Academy — Admin
+      </div>
+      <button id="logoutBtn" class="admin-logout">Log Out</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="admin-tabs">
+      <button class="admin-tab active" data-tab="announcements">Announcements</button>
+      <button class="admin-tab" data-tab="registrations">Admission Registrations</button>
+      <button class="admin-tab" data-tab="messages">Contact Messages</button>
+    </div>
+
+    <!-- ANNOUNCEMENTS TAB -->
+    <div class="admin-panel active" id="panel-announcements">
+      <div class="admin-panel-head">
+        <h2 style="font-size:1.3rem;">Post a new announcement</h2>
+      </div>
+
+      <div id="announceMsg" class="admin-msg"></div>
+
+      <div class="form-card" style="margin-bottom:32px;">
+        <form id="announceForm">
+          <div class="field">
+            <label for="annTitle">Title *</label>
+            <input type="text" id="annTitle" required placeholder="e.g. School Reopens Monday 14th">
+          </div>
+          <div class="field">
+            <label for="annBody">Details *</label>
+            <textarea id="annBody" required placeholder="Write the announcement here…"></textarea>
+          </div>
+          <div class="field" style="display:flex; align-items:center; gap:10px;">
+            <input type="checkbox" id="annPublished" checked style="width:auto;">
+            <label for="annPublished" style="margin:0;">Publish immediately (visible on the homepage)</label>
+          </div>
+          <button type="submit" id="announceSubmitBtn" class="btn btn-primary">Post Announcement</button>
+        </form>
+      </div>
+
+      <h2 style="font-size:1.2rem; margin-bottom:16px;">All announcements</h2>
+      <div id="announceTableWrap"><div class="spinner"></div></div>
+    </div>
+
+    <!-- REGISTRATIONS TAB -->
+    <div class="admin-panel" id="panel-registrations">
+      <div class="admin-panel-head">
+        <h2 style="font-size:1.3rem;">Admission registrations</h2>
+      </div>
+      <div id="regTableWrap"><div class="spinner"></div></div>
+    </div>
+
+    <!-- MESSAGES TAB -->
+    <div class="admin-panel" id="panel-messages">
+      <div class="admin-panel-head">
+        <h2 style="font-size:1.3rem;">Contact form messages</h2>
+      </div>
+      <div id="msgTableWrap"><div class="spinner"></div></div>
+    </div>
+  </div>
+  <div style="height:60px;"></div>
+</div>
+
+<script src="assets/admin.js"></script>
+</body>
+</html>
